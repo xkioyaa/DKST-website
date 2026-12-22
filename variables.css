@@ -1,0 +1,70 @@
+/* Дизайн-токены проекта DKST — Minimalist Streetwear / Underground */
+:root {
+  /* Палитра */
+  --color-bg:        #070707;
+  --color-card:      #111111;
+  --color-border:    #F5F5F5;
+  --color-text:      #F5F5F5;
+  --color-muted:     #C0C0C0;
+  --color-accent:    #FF007F;
+  --color-accent-2:  #C0C0C0;
+
+  /* Инверсия (ховер-состояния) */
+  --color-invert-bg:   #F5F5F5;
+  --color-invert-text: #070707;
+
+  /* Дополнительные оттенки */
+  --color-graphite:  #111111;
+  --color-silver:    #C0C0C0;
+  --color-on-accent: #070707;
+
+  /* Границы и тени */
+  --border-w: 2px;
+  --shadow-hard: 4px 4px 0 #FF007F;
+  --shadow-hard-light: 4px 4px 0 #F5F5F5;
+
+  /* Фактуры и типографика */
+  --grain-opacity: 0.06;
+  --tracking-stamp: 0.14em;
+
+  /* Шрифты */
+  --font-display: 'Unbounded', 'Arial Black', system-ui, sans-serif;
+  --font-gothic:  'Unbounded', 'Arial Black', system-ui, sans-serif;
+  --font-main:    'JetBrains Mono', 'Courier New', monospace;
+  --font-mono:    'JetBrains Mono', 'Courier New', monospace;
+
+  /* Размеры шрифтов (адаптивные) */
+  --text-xs:   clamp(0.625rem, 1.5vw, 0.75rem);
+  --text-sm:   clamp(0.75rem, 1.8vw, 0.875rem);
+  --text-base: clamp(0.875rem, 2vw, 1rem);
+  --text-lg:   clamp(1rem, 2.5vw, 1.25rem);
+  --text-xl:   clamp(1.25rem, 3vw, 1.75rem);
+  --text-2xl:  clamp(1.75rem, 4vw, 2.5rem);
+  --text-3xl:  clamp(2rem, 9vw, 5rem);
+
+  /* Отступы */
+  --space-xs:  0.25rem;
+  --space-sm:  0.5rem;
+  --space-md:  1rem;
+  --space-lg:  1.5rem;
+  --space-xl:  2rem;
+  --space-2xl: 3rem;
+  --space-3xl: 5rem;
+
+  /* Радиусы — строго острые углы */
+  --radius-sm: 0px;
+  --radius-md: 0px;
+
+  /* Контейнер */
+  --container-max: 1280px;
+  --container-pad: clamp(1rem, 4vw, 2rem);
+
+  /* Переходы */
+  --transition: 0.2s ease;
+
+  /* Брейкпоинты (для справки в комментариях) */
+  /* --bp-sm: 480px  */
+  /* --bp-md: 768px  */
+  /* --bp-lg: 1024px */
+  /* --bp-xl: 1280px */
+}

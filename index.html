@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="DKST Supply — архив, винтаж и уличная классика. Прямые сделки без посредников через Telegram." />
+  <title>DKST  — Архив, винтаж, стритвир</title>
+
+  <!-- Шрифты -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;700;800&amp;family=JetBrains+Mono:wght@400;500;700&amp;display=swap" rel="stylesheet" />
+
+  <!-- Стили -->
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- ==================== БЕГУЩАЯ СТРОКА ==================== -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker__track">
+      <span class="ticker__item">$ DKST ARCHIVE $ // STRICTLY ARCHIVE // NO RESTOCK // Y2K BLING // G-MONEY WORLDWIDE // @DKSTSTORE // </span>
+      <span class="ticker__item">$ DKST ARCHIVE $ // STRICTLY ARCHIVE // NO RESTOCK // Y2K BLING // G-MONEY WORLDWIDE // @DKSTSTORE // </span>
+    </div>
+  </div>
+
+  <!-- ==================== HEADER ==================== -->
+  <header class="header" role="banner">
+    <div class="container">
+      <div class="header__inner">
+        <!-- Логотип -->
+        <a href="assets/images/logo.jpg" class="header__logo" aria-label="DKST Archive">
+    <img src="assets/images/logo.png" alt="DKST">
+</a>
+
+        <!-- Навигация (десктоп) -->
+        <nav class="header__nav" aria-label="Основная навигация">
+          <ul class="header__nav-list">
+            <li><a href="#catalog" class="header__nav-link">Каталог</a></li>
+            <li><a href="#how-to-buy" class="header__nav-link">Как купить</a></li>
+            <li><a href="#trust" class="header__nav-link">Доверие</a></li>
+          </ul>
+        </nav>
+
+        <!-- Действия -->
+        <div class="header__actions">
+          <a href="https://t.me/DKSTSTORE" target="_blank" rel="noopener noreferrer" class="header__tg-btn" aria-label="Открыть Telegram-канал DKST">
+            <!-- SVG-иконка Telegram -->
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+            </svg>
+            Telegram
+          </a>
+          <!-- Бургер (мобайл) -->
+          <button class="header__burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-nav" id="burger-btn">
+            <span class="header__burger-line"></span>
+            <span class="header__burger-line"></span>
+            <span class="header__burger-line"></span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Мобильное меню -->
+      <nav class="header__mobile-nav" id="mobile-nav" aria-label="Мобильная навигация">
+        <a href="#catalog" class="header__nav-link">Каталог</a>
+        <a href="#how-to-buy" class="header__nav-link">Как купить</a>
+        <a href="#trust" class="header__nav-link">Доверие</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ==================== HERO ==================== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="hero__inner">
+          <p class="hero__label">$ [ EST. ARCHIVE // TG: @DKSTSTORE // NO RESTOCK ]</p>
+          <h1 class="hero__title" id="hero-title">DKST SUPPLY</h1>
+          <p class="hero__desc">
+            Отборный архив, винтаж и уличная классика. Прямые сделки без посредников.
+          </p>
+          <p class="hero__stamp" aria-hidden="true">[ STRICTLY ARCHIVE // NO RESTOCK // Y2K BLING ]</p>
+          <div class="hero__actions">
+            <a href="#catalog" class="btn btn--primary">[ СМОТРЕТЬ ЛОТЫ ]</a>
+            <a href="https://t.me/DKSTSTORE" target="_blank" rel="noopener noreferrer" class="btn btn--outline" aria-label="Перейти в Telegram-канал DKST">
+              <!-- SVG-иконка Telegram -->
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+              </svg>
+              [ TG КАНАЛ ]
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CATALOG ==================== -->
+    <section class="catalog" id="catalog" aria-labelledby="catalog-title">
+      <div class="container">
+        <div class="catalog__header">
+          <p class="catalog__kicker" aria-hidden="true">$ ARCHIVE LOTS // RESTOCK: NEVER</p>
+          <h2 class="section-title" id="catalog-title">Каталог</h2>
+
+          <!-- Поиск -->
+          <div class="catalog__search-wrap">
+            <label for="catalog-search" class="visually-hidden">Поиск по ID или названию</label>
+            <svg class="catalog__search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/>
+            </svg>
+            <input
+              type="search"
+              id="catalog-search"
+              class="catalog__search"
+              placeholder="Поиск по ID или названию..."
+              autocomplete="off"
+            />
+          </div>
+
+          <!-- Табы категорий -->
+          <div class="catalog__tabs" role="tablist" aria-label="Категории товаров">
+            <button class="catalog__tab catalog__tab--active" role="tab" aria-selected="true" data-category="all">Все</button>
+            <button class="catalog__tab" role="tab" aria-selected="false" data-category="shoes">Обувь</button>
+            <button class="catalog__tab" role="tab" aria-selected="false" data-category="outerwear">Верхняя одежда</button>
+            <button class="catalog__tab" role="tab" aria-selected="false" data-category="jeans">Джинсы</button>
+            <button class="catalog__tab" role="tab" aria-selected="false" data-category="pants">Штаны</button>
+            <button class="catalog__tab" role="tab" aria-selected="false" data-category="accessories">Аксессуары</button>
+          </div>
+        </div>
+
+        <!-- Сетка товаров (заполняется через js/products.js и js/main.js) -->
+        <div class="catalog__grid" id="catalog-grid" role="list" aria-live="polite" aria-label="Список товаров">
+          <!-- Товары рендерятся через JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== HOW TO BUY ==================== -->
+    <section class="how-to-buy" id="how-to-buy" aria-labelledby="how-title">
+      <div class="container">
+        <h2 class="section-title" id="how-title">Как купить</h2>
+
+        <div class="how-to-buy__grid">
+          <!-- Шаг 1 -->
+          <article class="step">
+            <span class="step__num" aria-hidden="true">01</span>
+            <h3 class="step__title">Выбери вещь</h3>
+            <p class="step__desc">Листай каталог, фильтруй по категориям и ищи по ID. Нашёл — запоминай артикул.</p>
+          </article>
+
+          <!-- Шаг 2 -->
+          <article class="step">
+            <span class="step__num" aria-hidden="true">02</span>
+            <h3 class="step__title">Напиши в TG</h3>
+            <p class="step__desc">Перейди в Telegram-канал и напиши нам ID товара. Ответим быстро, уточним наличие и размер.</p>
+          </article>
+
+          <!-- Шаг 3 -->
+          <article class="step">
+            <span class="step__num" aria-hidden="true">03</span>
+            <h3 class="step__title">Оплата</h3>
+            <p class="step__desc">Принимаем перевод на карту. Отправка только после подтверждения оплаты.</p>
+          </article>
+
+          <!-- Шаг 4 -->
+          <article class="step">
+            <span class="step__num" aria-hidden="true">04</span>
+            <h3 class="step__title">Доставка</h3>
+            <p class="step__desc">Отправляем СДЭК или Почтой России. Трек-номер — сразу после отправки. Упаковываем надёжно.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TRUST ==================== -->
+    <section class="trust" id="trust" aria-labelledby="trust-title">
+      <div class="container">
+        <div class="trust__inner">
+
+          <!-- Гарантии -->
+          <div>
+            <h2 class="section-title" id="trust-title">Гарантии</h2>
+            <div class="trust__guarantees">
+              <div class="guarantee">
+                <span class="guarantee__icon" aria-hidden="true">✓</span>
+                <h3 class="guarantee__title">Честное состояние</h3>
+                <p class="guarantee__text">Описываем дефекты без прикрас. Condition-грейд для каждой вещи.</p>
+              </div>
+              <div class="guarantee">
+                <span class="guarantee__icon" aria-hidden="true">✓</span>
+                <h3 class="guarantee__title">Реальные фото</h3>
+                <p class="guarantee__text">Только собственные снимки. Никаких стоковых картинок.</p>
+              </div>
+              <div class="guarantee">
+                <span class="guarantee__icon" aria-hidden="true">✓</span>
+                <h3 class="guarantee__title">Быстрая отправка</h3>
+                <p class="guarantee__text">Отправляем день в день или на следующий после оплаты.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Ревьюеры и отзывы -->
+          <div>
+            <h3 class="trust__reviews-title">Отзывы и подтверждения</h3>
+            <div class="trust__reviewers">
+              <a
+                href="https://t.me/alihh1337"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="reviewer-link"
+                aria-label="Telegram-пользователь alihh1337 — отзывы"
+              >
+                <span class="reviewer-link__at" aria-hidden="true">@</span>alihh1337
+              </a>
+              <a
+                href="https://t.me/B444OP01"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="reviewer-link"
+                aria-label="Telegram-пользователь B444OP01 — отзывы"
+              >
+                <span class="reviewer-link__at" aria-hidden="true">@</span>B444OP01
+              </a>
+              <a
+                href="https://t.me/MOHETA00"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="reviewer-link"
+                aria-label="Telegram-пользователь MOHETA00 — отзывы"
+              >
+                <span class="reviewer-link__at" aria-hidden="true">@</span>MOHETA00
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__inner">
+        <a href="/" class="footer__logo" aria-label="DKST Archive — на главную">DKST</a>
+
+        <nav class="footer__links" aria-label="Ссылки в подвале">
+          <a href="https://t.me/DKSTSTORE" target="_blank" rel="noopener noreferrer" class="footer__link">Telegram-канал</a>
+          <a href="#catalog" class="footer__link">Каталог</a>
+          <a href="#how-to-buy" class="footer__link">Как купить</a>
+        </nav>
+
+        <p class="footer__disclaimer">
+          Сайт является витриной Telegram-магазина. Все сделки осуществляются через Telegram.
+          DKST Archive не является юридическим лицом.
+        </p>
+        <p class="footer__serial" aria-hidden="true">DKST // SER-2010 // NO RESTOCK // $</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== БОКОВЫЕ АНДЕГРАУНД-ОРНАМЕНТЫ ==================== -->
+  <!-- Слева: симметричный Y2K-трайбл / кибер-сигил с шипами и переплетениями -->
+  <div class="side-art side-art--left" aria-hidden="true">
+    <svg class="side-art__svg" viewBox="0 0 220 560" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+      <g transform="translate(110 0)">
+        <g id="sigil-half">
+          <path d="M0 58 L46 96 L26 104 L72 148 L48 158 L92 202 L66 214 L104 258" stroke-width="1" />
+          <path d="M0 78 L30 96 L14 104 L44 132" stroke-width="0.75" />
+          <path d="M0 122 C 66 140, 66 240, 0 258" stroke-width="1" />
+          <path d="M0 146 C 42 166, 42 218, 0 238" stroke-width="0.75" />
+          <path d="M0 96 C 50 108, 50 150, 0 162 C 22 138, 22 120, 0 96 Z" stroke-width="0.75" />
+          <path d="M0 292 L58 312 L30 324 L76 366 L46 378 L90 422 L60 436 L100 484" stroke-width="1" />
+          <path d="M0 320 L40 336 L18 350 L52 384" stroke-width="0.75" />
+          <path d="M0 292 L34 306 L14 316 L40 344" stroke-width="0.75" />
+          <path d="M0 470 C 40 486, 40 520, 0 536" stroke-width="1" />
+          <path d="M0 56 L24 30 L12 14 L0 4" stroke-width="0.75" />
+        </g>
+        <use href="#sigil-half" transform="scale(-1 1)" />
+      </g>
+      <text x="110" y="554" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="9" letter-spacing="2.4" fill="currentColor" stroke="none">ARCHIVE_UNIT // 001</text>
+    </svg>
+  </div>
+
+  <!-- Справа: гравюрная композиция — хромированные звезды, цепь, штамп-штрихкод -->
+  <div class="side-art side-art--right" aria-hidden="true">
+    <svg class="side-art__svg" viewBox="0 0 220 560" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+      <defs>
+        <path id="spark" d="M0 -12 Q1.5 -1.5 12 0 Q1.5 1.5 0 12 Q-1.5 1.5 -12 0 Q-1.5 -1.5 0 -12 Z" />
+      </defs>
+
+      <!-- Переплетенная металлическая цепь -->
+      <path d="M64 40 C 108 74, 20 116, 64 150 C 108 184, 20 226, 64 260 C 108 294, 20 336, 64 370 C 108 404, 20 446, 64 480" stroke-width="1" />
+      <path d="M64 40 C 20 74, 108 116, 64 150 C 20 184, 108 226, 64 260 C 20 294, 108 336, 64 370 C 20 404, 108 446, 64 480" stroke-width="0.75" />
+      <g stroke-width="0.75">
+        <ellipse cx="64" cy="60" rx="12" ry="7" />
+        <ellipse cx="74" cy="100" rx="12" ry="7" />
+        <ellipse cx="54" cy="140" rx="12" ry="7" />
+        <ellipse cx="74" cy="180" rx="12" ry="7" />
+        <ellipse cx="54" cy="220" rx="12" ry="7" />
+        <ellipse cx="74" cy="260" rx="12" ry="7" />
+        <ellipse cx="54" cy="300" rx="12" ry="7" />
+        <ellipse cx="74" cy="340" rx="12" ry="7" />
+        <ellipse cx="54" cy="380" rx="12" ry="7" />
+        <ellipse cx="74" cy="420" rx="12" ry="7" />
+        <ellipse cx="54" cy="460" rx="12" ry="7" />
+      </g>
+
+      <!-- Y2K sparkles (тонкие хромированные звезды) -->
+      <g stroke-width="1">
+        <use href="#spark" transform="translate(156 54) scale(1.1)" />
+        <use href="#spark" transform="translate(186 118) scale(0.7)" />
+        <use href="#spark" transform="translate(140 176) scale(0.55)" />
+        <use href="#spark" transform="translate(178 250) scale(0.9)" />
+        <use href="#spark" transform="translate(132 318) scale(0.6)" />
+        <use href="#spark" transform="translate(170 396) scale(1.15)" />
+        <use href="#spark" transform="translate(120 470) scale(0.7)" />
+      </g>
+      <g stroke-width="0.75">
+        <use href="#spark" transform="translate(120 24) scale(0.5)" />
+        <use href="#spark" transform="translate(196 200) scale(0.5)" />
+        <use href="#spark" transform="translate(112 262) scale(0.45)" />
+        <use href="#spark" transform="translate(190 500) scale(0.55)" />
+      </g>
+
+      <!-- Вертикальный технический штамп-штрихкод -->
+      <path d="M18 498 H202 M18 498 V552 M202 498 V552" stroke-width="0.75" />
+      <g stroke-width="1">
+        <line x1="26" y1="504" x2="26" y2="546" />
+        <line x1="32" y1="504" x2="32" y2="546" stroke-width="0.75" />
+        <line x1="42" y1="504" x2="42" y2="546" />
+        <line x1="48" y1="504" x2="48" y2="546" stroke-width="0.75" />
+        <line x1="57" y1="504" x2="57" y2="546" />
+        <line x1="63" y1="504" x2="63" y2="546" />
+        <line x1="72" y1="504" x2="72" y2="546" stroke-width="0.75" />
+        <line x1="78" y1="504" x2="78" y2="546" />
+        <line x1="87" y1="504" x2="87" y2="546" />
+        <line x1="93" y1="504" x2="93" y2="546" stroke-width="0.75" />
+        <line x1="102" y1="504" x2="102" y2="546" />
+        <line x1="108" y1="504" x2="108" y2="546" />
+        <line x1="117" y1="504" x2="117" y2="546" stroke-width="0.75" />
+        <line x1="123" y1="504" x2="123" y2="546" />
+        <line x1="132" y1="504" x2="132" y2="546" />
+        <line x1="138" y1="504" x2="138" y2="546" stroke-width="0.75" />
+        <line x1="147" y1="504" x2="147" y2="546" />
+        <line x1="153" y1="504" x2="153" y2="546" />
+        <line x1="162" y1="504" x2="162" y2="546" stroke-width="0.75" />
+        <line x1="168" y1="504" x2="168" y2="546" />
+        <line x1="177" y1="504" x2="177" y2="546" />
+        <line x1="183" y1="504" x2="183" y2="546" stroke-width="0.75" />
+        <line x1="192" y1="504" x2="192" y2="546" />
+      </g>
+      <text x="110" y="493" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="7" letter-spacing="1.6" fill="currentColor" stroke="none">N 55°45 // E 37°37 // DKST-SER-2010</text>
+
+      <!-- Серийный номер по вертикали -->
+      <text x="10" y="380" text-anchor="middle" transform="rotate(-90 10 380)" font-family="'JetBrains Mono', monospace" font-size="9" letter-spacing="2.6" fill="currentColor" stroke="none">DKST // STRICTLY LEGIT // 2010-2026</text>
+    </svg>
+  </div>
+
+  <!-- ==================== МОДАЛЬНОЕ ОКНО ==================== -->
+  <div
+    class="modal"
+    id="product-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-product-name"
+    aria-hidden="true"
+  >
+    <div class="modal__inner">
+      <button class="modal__close" aria-label="Закрыть карточку товара" id="modal-close">✕</button>
+
+      <div class="modal__content">
+        <!-- Галерея -->
+        <div class="modal__gallery">
+          <img
+            id="modal-img"
+            class="modal__img"
+            src="assets/img/placeholder.svg"
+            alt="Фото товара"
+            width="300"
+            height="400"
+          />
+        </div>
+
+        <!-- Информация о товаре -->
+        <div class="modal__info">
+          <p class="modal__id" id="modal-id">ID: —</p>
+          <h2 class="modal__name" id="modal-product-name">—</h2>
+          <p class="modal__price" id="modal-price">—</p>
+
+          <!-- Метаданные -->
+          <div class="modal__meta" id="modal-meta">
+            <div class="modal__meta-row">
+              <span class="modal__meta-label">Состояние</span>
+              <span class="modal__meta-value" id="modal-condition">—</span>
+            </div>
+            <div class="modal__meta-row">
+              <span class="modal__meta-label">Размер</span>
+              <span class="modal__meta-value" id="modal-size">—</span>
+            </div>
+            <div class="modal__meta-row">
+              <span class="modal__meta-label">Категория</span>
+              <span class="modal__meta-value" id="modal-category">—</span>
+            </div>
+          </div>
+
+          <p class="modal__desc" id="modal-desc">—</p>
+
+          <!-- Действия -->
+          <div class="modal__actions">
+            <a
+              href="https://t.me/DKSTSTORE"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn--primary"
+              id="modal-tg-link"
+              aria-label="Написать в Telegram по поводу этого товара"
+            >
+              Написать в Telegram
+            </a>
+            <button
+              type="button"
+              class="btn btn--primary modal__buy-btn"
+              id="modal-buy-btn"
+              aria-label="Купить этот лот онлайн"
+            >
+              КУПИТЬ ОНЛАЙН
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div
+    class="checkout"
+    id="checkout-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="checkout-title"
+    aria-hidden="true"
+  >
+    <div class="checkout__inner">
+      <div class="checkout__header">
+        <h2 class="checkout__title" id="checkout-title">CHECKOUT // ОПЛАТА ЛОТА</h2>
+        <button class="checkout__close" type="button" id="checkout-close" aria-label="Закрыть окно оплаты">✕</button>
+      </div>
+
+      <div class="checkout__summary">
+        <p class="checkout__summary-id" id="checkout-lot-id">ID: —</p>
+        <p class="checkout__summary-name" id="checkout-lot-name">—</p>
+        <p class="checkout__summary-price" id="checkout-lot-price">—</p>
+      </div>
+
+      <form class="checkout__form" id="checkout-form">
+        <div class="checkout__fields">
+          <div class="checkout__field">
+            <label class="checkout__label" for="checkout-username">Telegram @username</label>
+            <input
+              class="checkout__input"
+              type="text"
+              id="checkout-username"
+              name="username"
+              placeholder="@username"
+              autocomplete="off"
+              required
+              aria-required="true"
+            />
+          </div>
+          <div class="checkout__field">
+            <label class="checkout__label" for="checkout-fullname">ФИО</label>
+            <input
+              class="checkout__input"
+              type="text"
+              id="checkout-fullname"
+              name="fullname"
+              placeholder="Иванов Иван Иванович"
+              autocomplete="name"
+              required
+              aria-required="true"
+            />
+          </div>
+          <div class="checkout__field">
+            <label class="checkout__label" for="checkout-address">Город и адрес ПВЗ СДЭК</label>
+            <input
+              class="checkout__input"
+              type="text"
+              id="checkout-address"
+              name="address"
+              placeholder="Москва, ул. Ленина, 1, ПВЗ СДЭК"
+              autocomplete="street-address"
+              required
+              aria-required="true"
+            />
+          </div>
+        </div>
+
+        <div class="checkout__tabs" role="tablist" aria-label="Способ оплаты">
+          <button
+            class="checkout__tab checkout__tab--active"
+            type="button"
+            role="tab"
+            id="checkout-tab-card"
+            aria-selected="true"
+            aria-controls="checkout-panel-card"
+            data-checkout-tab="card"
+          >
+            КАРТА
+          </button>
+          <button
+            class="checkout__tab"
+            type="button"
+            role="tab"
+            id="checkout-tab-sbp"
+            aria-selected="false"
+            aria-controls="checkout-panel-sbp"
+            data-checkout-tab="sbp"
+          >
+            СБП
+          </button>
+        </div>
+
+        <div
+          class="checkout__panel checkout__panel--card"
+          id="checkout-panel-card"
+          role="tabpanel"
+          aria-labelledby="checkout-tab-card"
+        >
+          <div class="checkout__field">
+            <label class="checkout__label" for="checkout-card-number">Номер карты</label>
+            <input
+              class="checkout__input"
+              type="text"
+              id="checkout-card-number"
+              name="card-number"
+              placeholder="0000 0000 0000 0000"
+              inputmode="numeric"
+              maxlength="19"
+              autocomplete="cc-number"
+            />
+          </div>
+          <div class="checkout__row">
+            <div class="checkout__field">
+              <label class="checkout__label" for="checkout-card-expiry">Срок действия</label>
+              <input
+                class="checkout__input"
+                type="text"
+                id="checkout-card-expiry"
+                name="card-expiry"
+                placeholder="ММ/ГГ"
+                inputmode="numeric"
+                maxlength="5"
+                autocomplete="cc-exp"
+              />
+            </div>
+            <div class="checkout__field">
+              <label class="checkout__label" for="checkout-card-cvc">CVC</label>
+              <input
+                class="checkout__input"
+                type="password"
+                id="checkout-card-cvc"
+                name="card-cvc"
+                placeholder="CVC"
+                inputmode="numeric"
+                maxlength="3"
+                autocomplete="cc-csc"
+              />
+            </div>
+          </div>
+          <button class="checkout__submit" type="submit" id="checkout-card-submit">ОПЛАТИТЬ</button>
+        </div>
+
+        <div
+          class="checkout__panel checkout__panel--sbp"
+          id="checkout-panel-sbp"
+          role="tabpanel"
+          aria-labelledby="checkout-tab-sbp"
+          hidden
+        >
+          <p class="checkout__requisites" id="checkout-requisites">+7 (999) 000-00-00 // Т-Банк // DKST ARCHIVE</p>
+          <button class="checkout__copy-btn" type="button" id="checkout-sbp-copy">СКОПИРОВАТЬ НОМЕР</button>
+          <button class="checkout__submit" type="submit" id="checkout-sbp-confirm">Я ПЕРЕВЕЛ</button>
+        </div>
+      </form>
+
+      <div class="checkout__loading" id="checkout-loading" role="status" aria-live="polite" hidden>
+        <p class="checkout__loading-text">ПРОВЕРКА ТРАНЗАКЦИИ... // WAIT</p>
+      </div>
+
+      <div class="checkout__receipt" id="checkout-receipt" role="status" aria-live="polite" hidden>
+        <p class="checkout__receipt-status">[ ✓ ОПЛАТА ПОДТВЕРЖДЕНА ]</p>
+        <p class="checkout__receipt-order">
+          ЗАКАЗ <span class="checkout__receipt-number" id="checkout-order-number">#DKST-XXXX</span>
+        </p>
+        <p class="checkout__receipt-note">
+          Лот зарезервирован. Менеджер свяжется по
+          <span class="checkout__receipt-username" id="checkout-receipt-username">@username</span>
+          в течение 15 минут для отправки трек-номера.
+        </p>
+        <button class="checkout__receipt-close" type="button" id="checkout-receipt-close">ЗАКРЫТЬ</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- JS -->
+  <script src="js/products.js" defer></script>
+  <script src="js/main.js" defer></script>
+
+</body>
+</html>
